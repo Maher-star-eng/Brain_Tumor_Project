@@ -1,0 +1,22 @@
+# Large data files - download from Kaggle
+data/
+
+# Trained model weights - too large for GitHub
+notebooks/*.pth
+
+# Python virtual environment
+.venv/
+
+# macOS metadata
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Output directory (empty)
+output/
